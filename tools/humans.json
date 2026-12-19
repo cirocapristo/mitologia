@@ -1,0 +1,306 @@
+[
+ {
+  "id": "teseo",
+  "gender": 1.0,
+  "age": 0.5,
+  "muscle": 0.75,
+  "weight": 0.5,
+  "height": 0.55,
+  "proportions": 0.8,
+  "race": {
+   "caucasian": 0.8,
+   "african": 0.12,
+   "asian": 0.08
+  },
+  "skin": "young_caucasian_male",
+  "hair": "short02"
+ },
+ {
+  "id": "atalanta",
+  "gender": 0.0,
+  "age": 0.45,
+  "muscle": 0.65,
+  "weight": 0.42,
+  "height": 0.6,
+  "proportions": 0.85,
+  "cupsize": 0.45,
+  "race": {
+   "caucasian": 0.85,
+   "african": 0.08,
+   "asian": 0.07
+  },
+  "skin": "young_caucasian_female",
+  "hair": "braid01",
+  "eyebrows": "eyebrow009"
+ },
+ {
+  "id": "heracles",
+  "gender": 1.0,
+  "age": 0.55,
+  "muscle": 0.95,
+  "weight": 0.62,
+  "height": 0.7,
+  "proportions": 0.75,
+  "race": {
+   "caucasian": 0.7,
+   "african": 0.22,
+   "asian": 0.08
+  },
+  "skin": "young_caucasian_male2",
+  "hair": "short04",
+  "eyebrows": "eyebrow002"
+ },
+ {
+  "id": "aquiles",
+  "gender": 1.0,
+  "age": 0.42,
+  "muscle": 0.72,
+  "weight": 0.45,
+  "height": 0.62,
+  "proportions": 0.9,
+  "race": {
+   "caucasian": 0.9,
+   "african": 0.05,
+   "asian": 0.05
+  },
+  "skin": "young_caucasian_male",
+  "hair": "long01"
+ },
+ {
+  "id": "odiseo",
+  "gender": 1.0,
+  "age": 0.6,
+  "muscle": 0.68,
+  "weight": 0.52,
+  "height": 0.45,
+  "proportions": 0.7,
+  "race": {
+   "caucasian": 0.8,
+   "african": 0.1,
+   "asian": 0.1
+  },
+  "skin": "middleage_caucasian_male",
+  "hair": "short01",
+  "eyebrows": "eyebrow002"
+ },
+ {
+  "id": "hipolita",
+  "gender": 0.0,
+  "age": 0.5,
+  "muscle": 0.75,
+  "weight": 0.48,
+  "height": 0.68,
+  "proportions": 0.8,
+  "cupsize": 0.5,
+  "race": {
+   "caucasian": 0.6,
+   "african": 0.2,
+   "asian": 0.2
+  },
+  "skin": "young_caucasian_female2",
+  "hair": "ponytail01",
+  "eyebrows": "eyebrow009"
+ },
+ {
+  "id": "perseo",
+  "gender": 1.0,
+  "age": 0.4,
+  "muscle": 0.65,
+  "weight": 0.45,
+  "height": 0.55,
+  "proportions": 0.85,
+  "race": {
+   "caucasian": 0.85,
+   "african": 0.1,
+   "asian": 0.05
+  },
+  "skin": "young_caucasian_male2",
+  "hair": "short03"
+ },
+ {
+  "id": "jason",
+  "gender": 1.0,
+  "age": 0.5,
+  "muscle": 0.7,
+  "weight": 0.5,
+  "height": 0.6,
+  "proportions": 0.8,
+  "race": {
+   "caucasian": 0.85,
+   "african": 0.08,
+   "asian": 0.07
+  },
+  "skin": "young_caucasian_male",
+  "hair": "long01"
+ },
+ {
+  "id": "zeus",
+  "gender": 1.0,
+  "age": 0.85,
+  "muscle": 0.7,
+  "weight": 0.6,
+  "height": 0.72,
+  "proportions": 0.7,
+  "race": {
+   "caucasian": 0.85,
+   "african": 0.1,
+   "asian": 0.05
+  },
+  "skin": "old_caucasian_male",
+  "hair": "long01",
+  "eyebrows": "eyebrow002"
+ },
+ {
+  "id": "joven",
+  "gender": 1.0,
+  "age": 0.4,
+  "muscle": 0.6,
+  "weight": 0.45,
+  "height": 0.58,
+  "proportions": 0.9,
+  "race": {
+   "caucasian": 0.85,
+   "african": 0.1,
+   "asian": 0.05
+  },
+  "skin": "young_caucasian_male2",
+  "hair": "short02"
+ },
+ {
+  "id": "diosa",
+  "gender": 0.0,
+  "age": 0.45,
+  "muscle": 0.45,
+  "weight": 0.45,
+  "height": 0.62,
+  "proportions": 0.95,
+  "cupsize": 0.5,
+  "race": {
+   "caucasian": 0.9,
+   "african": 0.05,
+   "asian": 0.05
+  },
+  "skin": "young_caucasian_female",
+  "hair": "long01",
+  "eyebrows": "eyebrow009"
+ },
+ {
+  "id": "hombre",
+  "gender": 1.0,
+  "age": 0.62,
+  "muscle": 0.55,
+  "weight": 0.58,
+  "height": 0.5,
+  "proportions": 0.6,
+  "race": {
+   "caucasian": 0.75,
+   "african": 0.15,
+   "asian": 0.1
+  },
+  "skin": "middleage_caucasian_male",
+  "hair": "short04",
+  "eyebrows": "eyebrow002"
+ },
+ {
+  "id": "medea",
+  "gender": 0.0,
+  "age": 0.5,
+  "muscle": 0.45,
+  "weight": 0.45,
+  "height": 0.55,
+  "proportions": 0.9,
+  "cupsize": 0.5,
+  "race": {
+   "caucasian": 0.6,
+   "african": 0.1,
+   "asian": 0.3
+  },
+  "skin": "young_caucasian_female2",
+  "hair": "bob01",
+  "eyebrows": "eyebrow009"
+ },
+ {
+  "id": "orfeo",
+  "gender": 1.0,
+  "age": 0.42,
+  "muscle": 0.5,
+  "weight": 0.42,
+  "height": 0.55,
+  "proportions": 0.9,
+  "race": {
+   "caucasian": 0.9,
+   "african": 0.05,
+   "asian": 0.05
+  },
+  "skin": "young_caucasian_male",
+  "hair": "long01"
+ },
+ {
+  "id": "diomedes",
+  "gender": 1.0,
+  "age": 0.52,
+  "muscle": 0.8,
+  "weight": 0.55,
+  "height": 0.6,
+  "proportions": 0.8,
+  "race": {
+   "caucasian": 0.75,
+   "african": 0.15,
+   "asian": 0.1
+  },
+  "skin": "young_caucasian_male2",
+  "hair": "short03",
+  "eyebrows": "eyebrow002"
+ },
+ {
+  "id": "viejo",
+  "gender": 1.0,
+  "age": 0.95,
+  "muscle": 0.4,
+  "weight": 0.45,
+  "height": 0.48,
+  "proportions": 0.6,
+  "race": {
+   "caucasian": 0.85,
+   "african": 0.08,
+   "asian": 0.07
+  },
+  "skin": "old_caucasian_male",
+  "hair": "short03",
+  "eyebrows": "eyebrow001"
+ },
+ {
+  "id": "anciana",
+  "gender": 0.0,
+  "age": 0.97,
+  "muscle": 0.3,
+  "weight": 0.45,
+  "height": 0.4,
+  "proportions": 0.55,
+  "cupsize": 0.4,
+  "race": {
+   "caucasian": 0.85,
+   "african": 0.08,
+   "asian": 0.07
+  },
+  "skin": "old_caucasian_female",
+  "hair": "long01",
+  "eyebrows": "eyebrow009"
+ },
+ {
+  "id": "gigante",
+  "gender": 1.0,
+  "age": 0.6,
+  "muscle": 1.0,
+  "weight": 0.85,
+  "height": 0.95,
+  "proportions": 0.5,
+  "race": {
+   "caucasian": 0.6,
+   "african": 0.3,
+   "asian": 0.1
+  },
+  "skin": "middleage_caucasian_male",
+  "hair": null
+ }
+]
